@@ -7,7 +7,6 @@ function insertionSort(array){
     for(let i = 1; i < array.length; i++){ 
         let atual = array[i];
         let j = i - 1;
-        let troca;
         
         console.log(`Atual = ${atual}`);
         console.log(`J = ${j}`);
