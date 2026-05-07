@@ -12,20 +12,16 @@ function insertionSort(array){
         console.log(`Atual = ${atual}`);
         console.log(`J = ${j}`);
         
-        while(array[j] >= atual && j >= 0){
-            console.log(`Array[j] ${array[j]} é maior que atual = ${atual}`);
-            troca = array[j];
-            console.log(`Troca recebe array[j] = ${array[j]}`);
-            
-            console.log(`Array[j] ${array[j]} recebe atual ${atual}`);
-            array[j] = atual;
-            
-            console.log(`Array[j +1] = ${array[j + 1]} recebe Troca = ${troca}`);
-            array[j + 1] = troca;
-
-            console.log(`Array(while) ${array} array[j] ${array[j]} atual ${atual}`);
+        while(j >=0 && array[j] >= atual){
+            console.log(`Array[j] = ${array[j]} é maior que ${atual}`);
+            console.log(`Array[j + 1] = ${array[j + 1]} recebe array[j] = ${array[j]}`);
+            array[j + 1] = array[j];
             j--;
+            console.log(`Array(while) ${array}`);
         }
+        
+        console.log(`j = ${j} Array[j + 1] = ${array[j + 1]} recebe atual = ${atual}`);
+        array[j + 1] = atual;
         
         console.log(`Array (laço for) ${array}`);
         
